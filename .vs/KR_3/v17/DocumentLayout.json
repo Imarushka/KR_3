@@ -1,0 +1,137 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\\u0412\u0440\u0435\u043C\u0435\u043D\u043D\u043E\\Files\\Study\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\KR_3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9E3DF92A-E9D3-44ED-B407-49FCBA4DF002}|KR_3\\KR_3.csproj|C:\\\u0412\u0440\u0435\u043C\u0435\u043D\u043D\u043E\\Files\\Study\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\KR_3\\kr_3\\marsh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E3DF92A-E9D3-44ED-B407-49FCBA4DF002}|KR_3\\KR_3.csproj|solutionrelative:kr_3\\marsh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E3DF92A-E9D3-44ED-B407-49FCBA4DF002}|KR_3\\KR_3.csproj|C:\\\u0412\u0440\u0435\u043C\u0435\u043D\u043D\u043E\\Files\\Study\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\KR_3\\kr_3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E3DF92A-E9D3-44ED-B407-49FCBA4DF002}|KR_3\\KR_3.csproj|solutionrelative:kr_3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E3DF92A-E9D3-44ED-B407-49FCBA4DF002}|KR_3\\KR_3.csproj|C:\\\u0412\u0440\u0435\u043C\u0435\u043D\u043D\u043E\\Files\\Study\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\KR_3\\kr_3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9E3DF92A-E9D3-44ED-B407-49FCBA4DF002}|KR_3\\KR_3.csproj|solutionrelative:kr_3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E3DF92A-E9D3-44ED-B407-49FCBA4DF002}|KR_3\\KR_3.csproj|C:\\\u0412\u0440\u0435\u043C\u0435\u043D\u043D\u043E\\Files\\Study\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\KR_3\\kr_3\\ways.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E3DF92A-E9D3-44ED-B407-49FCBA4DF002}|KR_3\\KR_3.csproj|solutionrelative:kr_3\\ways.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E3DF92A-E9D3-44ED-B407-49FCBA4DF002}|KR_3\\KR_3.csproj|C:\\\u0412\u0440\u0435\u043C\u0435\u043D\u043D\u043E\\Files\\Study\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\KR_3\\kr_3\\sortablebindinglist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E3DF92A-E9D3-44ED-B407-49FCBA4DF002}|KR_3\\KR_3.csproj|solutionrelative:kr_3\\sortablebindinglist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E3DF92A-E9D3-44ED-B407-49FCBA4DF002}|KR_3\\KR_3.csproj|C:\\\u0412\u0440\u0435\u043C\u0435\u043D\u043D\u043E\\Files\\Study\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\KR_3\\kr_3\\marsh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9E3DF92A-E9D3-44ED-B407-49FCBA4DF002}|KR_3\\KR_3.csproj|solutionrelative:kr_3\\marsh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E3DF92A-E9D3-44ED-B407-49FCBA4DF002}|KR_3\\KR_3.csproj|c:\\\u0432\u0440\u0435\u043C\u0435\u043D\u043D\u043E\\files\\study\\2 \u043A\u0443\u0440\u0441\\\u043E\u043E\u043F\\kr_3\\kr_3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E3DF92A-E9D3-44ED-B407-49FCBA4DF002}|KR_3\\KR_3.csproj|solutionrelative:kr_3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\\u0412\u0440\u0435\u043C\u0435\u043D\u043D\u043E\\Files\\Study\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\KR_3\\KR_3\\Program.cs",
+              "RelativeDocumentMoniker": "KR_3\\Program.cs",
+              "ToolTip": "C:\\\u0412\u0440\u0435\u043C\u0435\u043D\u043D\u043E\\Files\\Study\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\KR_3\\KR_3\\Program.cs",
+              "RelativeToolTip": "KR_3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-29T09:17:06.615Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WAYS.cs",
+              "DocumentMoniker": "C:\\\u0412\u0440\u0435\u043C\u0435\u043D\u043D\u043E\\Files\\Study\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\KR_3\\KR_3\\WAYS.cs",
+              "RelativeDocumentMoniker": "KR_3\\WAYS.cs",
+              "ToolTip": "C:\\\u0412\u0440\u0435\u043C\u0435\u043D\u043D\u043E\\Files\\Study\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\KR_3\\KR_3\\WAYS.cs",
+              "RelativeToolTip": "KR_3\\WAYS.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-27T16:22:43.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\\u0412\u0440\u0435\u043C\u0435\u043D\u043D\u043E\\Files\\Study\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\KR_3\\KR_3\\Form1.cs",
+              "RelativeDocumentMoniker": "KR_3\\Form1.cs",
+              "ToolTip": "C:\\\u0412\u0440\u0435\u043C\u0435\u043D\u043D\u043E\\Files\\Study\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\KR_3\\KR_3\\Form1.cs",
+              "RelativeToolTip": "KR_3\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAABvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-27T16:10:36.219Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\\u0412\u0440\u0435\u043C\u0435\u043D\u043D\u043E\\Files\\Study\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\KR_3\\KR_3\\Form1.cs",
+              "RelativeDocumentMoniker": "KR_3\\Form1.cs",
+              "ToolTip": "C:\\\u0412\u0440\u0435\u043C\u0435\u043D\u043D\u043E\\Files\\Study\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\KR_3\\KR_3\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "KR_3\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-27T16:05:03.618Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SortableBindingList.cs",
+              "DocumentMoniker": "C:\\\u0412\u0440\u0435\u043C\u0435\u043D\u043D\u043E\\Files\\Study\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\KR_3\\KR_3\\SortableBindingList.cs",
+              "RelativeDocumentMoniker": "KR_3\\SortableBindingList.cs",
+              "ToolTip": "C:\\\u0412\u0440\u0435\u043C\u0435\u043D\u043D\u043E\\Files\\Study\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\KR_3\\KR_3\\SortableBindingList.cs",
+              "RelativeToolTip": "KR_3\\SortableBindingList.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-27T16:04:42.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Marsh.cs",
+              "DocumentMoniker": "C:\\\u0412\u0440\u0435\u043C\u0435\u043D\u043D\u043E\\Files\\Study\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\KR_3\\KR_3\\Marsh.cs",
+              "RelativeDocumentMoniker": "KR_3\\Marsh.cs",
+              "ToolTip": "C:\\\u0412\u0440\u0435\u043C\u0435\u043D\u043D\u043E\\Files\\Study\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\KR_3\\KR_3\\Marsh.cs",
+              "RelativeToolTip": "KR_3\\Marsh.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAAAEEAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-27T13:10:35.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Marsh.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\\u0412\u0440\u0435\u043C\u0435\u043D\u043D\u043E\\Files\\Study\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\KR_3\\KR_3\\Marsh.cs",
+              "RelativeDocumentMoniker": "KR_3\\Marsh.cs",
+              "ToolTip": "C:\\\u0412\u0440\u0435\u043C\u0435\u043D\u043D\u043E\\Files\\Study\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\KR_3\\KR_3\\Marsh.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "KR_3\\Marsh.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-03T09:01:46.145Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

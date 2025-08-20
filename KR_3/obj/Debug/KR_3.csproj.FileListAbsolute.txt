@@ -1,0 +1,23 @@
+D:\Files\Study\ООП\KR_3\KR_3\bin\Debug\KR_3.exe.config
+D:\Files\Study\ООП\KR_3\KR_3\bin\Debug\KR_3.exe
+D:\Files\Study\ООП\KR_3\KR_3\bin\Debug\KR_3.pdb
+D:\Files\Study\ООП\KR_3\KR_3\obj\Debug\KR_3.csproj.AssemblyReference.cache
+D:\Files\Study\ООП\KR_3\KR_3\obj\Debug\KR_3.FormWay.resources
+D:\Files\Study\ООП\KR_3\KR_3\obj\Debug\KR_3.Marsh.resources
+D:\Files\Study\ООП\KR_3\KR_3\obj\Debug\KR_3.Properties.Resources.resources
+D:\Files\Study\ООП\KR_3\KR_3\obj\Debug\KR_3.csproj.GenerateResource.cache
+D:\Files\Study\ООП\KR_3\KR_3\obj\Debug\KR_3.csproj.CoreCompileInputs.cache
+D:\Files\Study\ООП\KR_3\KR_3\obj\Debug\KR_3.exe
+D:\Files\Study\ООП\KR_3\KR_3\obj\Debug\KR_3.pdb
+C:\Временно\Files\Study\2 курс\ООП\KR_3\KR_3\bin\Debug\KR_3.exe.config
+C:\Временно\Files\Study\2 курс\ООП\KR_3\KR_3\bin\Debug\KR_3.exe
+C:\Временно\Files\Study\2 курс\ООП\KR_3\KR_3\bin\Debug\KR_3.pdb
+C:\Временно\Files\Study\2 курс\ООП\KR_3\KR_3\obj\Debug\KR_3.csproj.AssemblyReference.cache
+C:\Временно\Files\Study\2 курс\ООП\KR_3\KR_3\obj\Debug\KR_3.exe.config
+C:\Временно\Files\Study\2 курс\ООП\KR_3\KR_3\obj\Debug\KR_3.FormWay.resources
+C:\Временно\Files\Study\2 курс\ООП\KR_3\KR_3\obj\Debug\KR_3.Marsh.resources
+C:\Временно\Files\Study\2 курс\ООП\KR_3\KR_3\obj\Debug\KR_3.Properties.Resources.resources
+C:\Временно\Files\Study\2 курс\ООП\KR_3\KR_3\obj\Debug\KR_3.csproj.GenerateResource.cache
+C:\Временно\Files\Study\2 курс\ООП\KR_3\KR_3\obj\Debug\KR_3.csproj.CoreCompileInputs.cache
+C:\Временно\Files\Study\2 курс\ООП\KR_3\KR_3\obj\Debug\KR_3.exe
+C:\Временно\Files\Study\2 курс\ООП\KR_3\KR_3\obj\Debug\KR_3.pdb
